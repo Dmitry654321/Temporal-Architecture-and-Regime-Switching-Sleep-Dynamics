@@ -3,9 +3,7 @@
 run_paper_final.py
 ==================
 
-Single-file *authoritative* reproduction pipeline matching the notebook-style
-pipeline captured in `text code.txt` and the reported key numbers in
-`final_submission_sleep_paper_with_7_figures.pdf`:
+Single-file 
 
 - Regime counts: Home-like=573, Disruption=277
 - Transition matrices with Bad->Bad ~0.516 (Home-like) vs ~0.624 (Disruption)
@@ -22,10 +20,7 @@ Outputs:
     tables/*.json
     figures/*.png
 
-Notes:
-- This is intentionally faithful to the executed logic in `text code.txt`.
-- Determinism: fixed seeds (PBCI ridge uses sklearn deterministic; HMM uses seed=42).
-"""
+
 
 from __future__ import annotations
 
